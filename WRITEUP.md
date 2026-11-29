@@ -82,5 +82,5 @@ than its 2017 registration.
 
 ## Live
 
-* **Web app:** https://domainguard-snowy.vercel.app
+* **Web app:** https://sukoon.tech/domainguard/
 * **API health:** `GET /api/health`

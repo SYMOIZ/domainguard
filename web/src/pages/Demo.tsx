@@ -14,7 +14,7 @@ export default function Demo() {
   const timer = useRef<number>();
 
   useEffect(() => {
-    fetch("/replay.json").then((r) => (r.ok ? r.json() : null)).then(setData).catch(() => setData(null));
+    fetch(`${import.meta.env.BASE_URL}replay.json`).then((r) => (r.ok ? r.json() : null)).then(setData).catch(() => setData(null));
     return () => window.clearInterval(timer.current);
   }, []);
 

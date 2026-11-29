@@ -13,6 +13,8 @@ import DomainDetail from "./pages/DomainDetail";
 import Home from "./pages/Home";
 import SignIn from "./pages/SignIn";
 
+const BASENAME = import.meta.env.BASE_URL === "/" ? undefined : import.meta.env.BASE_URL.slice(0, -1);
+
 function RouteEffects() {
   const loc = useLocation();
   useEffect(() => {
@@ -27,7 +29,7 @@ function RouteEffects() {
 loadDevSession().finally(() => createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={BASENAME}>
         <RouteEffects />
         <Routes>
           <Route path="/" element={<Home />} />

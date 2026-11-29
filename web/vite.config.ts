@@ -7,6 +7,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
   const target = env.DG_API_PROXY_TARGET;
   return {
+    base: env.VITE_BASE || "/",
     plugins: [react()],
     server: {
       port: 5173,
