@@ -1,5 +1,5 @@
 // DomainGuard SDK for Node.js 18+ (no dependencies).
-const DEFAULT_BASE_URL = "https://sukoon.tech/domainguard-api";
+const DEFAULT_BASE_URL = "https://d1g7b71o0m6jbk.cloudfront.net/api";
 const RISKY = new Set(["Block", "Freeze", "Unknown"]);
 
 export class DomainGuardError extends Error {

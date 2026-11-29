@@ -10,7 +10,7 @@ from typing import List, Optional
 __all__ = ["DomainGuard", "CheckResult", "DomainGuardError"]
 __version__ = "1.0.0"
 
-DEFAULT_BASE_URL = "https://sukoon.tech/domainguard-api"
+DEFAULT_BASE_URL = "https://d1g7b71o0m6jbk.cloudfront.net/api"
 RISKY = {"Block", "Freeze", "Unknown"}
 
 

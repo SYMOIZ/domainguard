@@ -12,7 +12,7 @@ every password reset or sign-in, and **blocks email-based recovery the moment th
 changes owner or starts to die.**
 
 <p>
-  <a href="https://sukoon.tech/domainguard/"><img alt="Live on AWS" src="https://img.shields.io/badge/Live%20on%20AWS-sukoon.tech%2Fdomainguard-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white"></a>
+  <a href="https://d1g7b71o0m6jbk.cloudfront.net"><img alt="Live on AWS" src="https://img.shields.io/badge/Live%20on%20AWS-open%20DomainGuard-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white"></a>
   <a href="https://domainguard-snowy.vercel.app"><img alt="Mirror" src="https://img.shields.io/badge/Mirror-open%20demo-111113?style=for-the-badge"></a>
   <a href="https://builder.aws.com"><img alt="AWS hackathon" src="https://img.shields.io/badge/AWS%20Builder%20Center-Let%20the%20Agent%20Review%20You-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"></a>
 </p>
@@ -98,9 +98,9 @@ flowchart LR
 
 * **One container** on an EC2 host that was already running, next to its other apps: the API, the guard, the dashboard API and the daily 02:00 UTC sweep.
 * **Data** lives in a `domainguard` database inside the host's existing Postgres container, with nightly `pg_dump` backups kept for 7 days.
-* **HTTPS** through the host's existing nginx and certificate.
+* **HTTPS** through Amazon CloudFront in front of the host's nginx.
 * **Cognito** handles sign-up email OTP, password-reset codes and authenticator (TOTP) MFA. All calls go through the API with the app-client secret, so the guard can't be bypassed from a browser.
-* **The web app** is a static React build served by the same nginx at `/domainguard/`.
+* **The web app** is a static React build served by the host's nginx behind CloudFront.
 
 ## Repository
 
@@ -119,7 +119,7 @@ flowchart LR
 ## Use the API
 
 ```bash
-curl -X POST https://<your-domainguard-host>/api/v1/check \
+curl -X POST https://d1g7b71o0m6jbk.cloudfront.net/api/v1/check \
   -H "x-api-key: $DOMAINGUARD_KEY" -H "Content-Type: application/json" \
   -d '{"email": "ali@acme-labs.io", "knownSince": "2022-03-03"}'
 ```
@@ -158,7 +158,7 @@ python -m venv .venv && .venv/bin/pip install -r src/requirements.txt pytest
 ### Frontend locally
 ```bash
 cd web && npm install
-VITE_API_URL=https://<your-domainguard-host>/api npm run dev
+VITE_API_URL=https://d1g7b71o0m6jbk.cloudfront.net/api npm run dev
 ```
 
 ### Deploy

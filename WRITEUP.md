@@ -82,5 +82,5 @@ than its 2017 registration.
 
 ## Live
 
-* **Web app:** https://sukoon.tech/domainguard/
+* **Web app:** https://d1g7b71o0m6jbk.cloudfront.net
 * **API health:** `GET /api/health`
