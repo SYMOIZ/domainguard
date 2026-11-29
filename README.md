@@ -11,7 +11,7 @@ expiry, registry status, registrar, nameservers, mail servers), re-checks it eve
 every password reset or sign-in, and **blocks email-based recovery the moment the domain
 changes owner or starts to die.**
 
-**Live demo:** https://domainguard-snowy.vercel.app  ·  **Hackathon:** AWS Builder Center: *Let the Agent Review You*
+**Live demo:** https://domainguard-snowy.vercel.app  ·  **Video (2:32):** [watch the product overview](https://github.com/SYMOIZ/domainguard/releases/download/launch-video/DomainGuard-launch.mp4)  ·  **Hackathon:** AWS Builder Center: *Let the Agent Review You*
 
 | Without DomainGuard | With DomainGuard |
 |---|---|
