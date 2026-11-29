@@ -82,5 +82,5 @@ than its 2017 registration.
 
 ## Live
 
-* **Web app:** LIVE_URL
+* **Web app:** https://domainguard-snowy.vercel.app
 * **API health:** `GET /api/health`
