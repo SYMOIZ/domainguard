@@ -1,0 +1,22 @@
+.aws-sam/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+*.tmp.json
+.venv/
+web/node_modules/
+web/dist/
+*.log
+*.tsbuildinfo
+
+# local test session (written by scripts/live_test.py)
+web/public/dev-session.json
+results/*.raw
+*.tgz
+outputs.json
+PROGRESS.md
+WAR-REVIEW.md
+deploy/local.env

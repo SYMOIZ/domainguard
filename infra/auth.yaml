@@ -1,0 +1,64 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >
+  DomainGuard sign-in only (stack domainguard-v2, slimmed down): the existing Cognito user pool,
+  used for email OTP verification and optional TOTP MFA. Everything else runs on the existing
+  EC2 host in Docker. The app client is confidential (has a secret), so only the DomainGuard
+  server can call sign-up, sign-in and password reset - the guard cannot be bypassed from a browser.
+
+Resources:
+  UserPool:
+    Type: AWS::Cognito::UserPool
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      UserPoolName: domainguard-v2-users
+      DeletionProtection: ACTIVE
+      UsernameAttributes: [email]
+      AutoVerifiedAttributes: [email]
+      UsernameConfiguration: {CaseSensitive: false}
+      MfaConfiguration: OPTIONAL
+      EnabledMfas: [SOFTWARE_TOKEN_MFA]
+      AccountRecoverySetting:
+        RecoveryMechanisms:
+          - {Name: verified_email, Priority: 1}
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 10
+          RequireLowercase: true
+          RequireUppercase: true
+          RequireNumbers: true
+          RequireSymbols: false
+      Schema:
+        - {Name: email, AttributeDataType: String, Required: true, Mutable: true}
+      VerificationMessageTemplate:
+        DefaultEmailOption: CONFIRM_WITH_CODE
+        EmailSubject: Your DomainGuard verification code
+        EmailMessage: "Your DomainGuard code is {####}. It expires in 24 hours."
+      UserPoolTags:
+        Project: DomainGuard
+
+  ServerClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      ClientName: domainguard-server
+      UserPoolId: !Ref UserPool
+      GenerateSecret: true
+      PreventUserExistenceErrors: ENABLED
+      EnableTokenRevocation: true
+      ExplicitAuthFlows: [ALLOW_USER_PASSWORD_AUTH, ALLOW_REFRESH_TOKEN_AUTH]
+      AccessTokenValidity: 1
+      IdTokenValidity: 1
+      RefreshTokenValidity: 30
+      TokenValidityUnits: {AccessToken: hours, IdToken: hours, RefreshToken: days}
+
+  AdminsGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties:
+      GroupName: admins
+      UserPoolId: !Ref UserPool
+      Description: Can see every watched domain on the dashboard.
+
+Outputs:
+  UserPoolId: {Value: !Ref UserPool}
+  UserPoolArn: {Value: !GetAtt UserPool.Arn}
+  UserPoolClientId: {Value: !Ref ServerClient}

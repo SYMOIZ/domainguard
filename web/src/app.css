@@ -1,0 +1,13 @@
+/* App-level additions on top of design.css (copied unchanged from the DomainGuard.html design). */
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #fff; }
+.dg { min-height: 100vh; }
+.dg button:disabled { opacity: 0.45; cursor: not-allowed; }
+.dg .btn-primary:disabled:hover { opacity: 0.45; }
+.dg .link { font-family: inherit; color: var(--fg); }
+.dg a.row-link { color: inherit; }
+.dg .side-item { text-decoration: none; }
+.dg select, .dg textarea { font-family: inherit; }
+@media (max-width: 720px) {
+  .dg aside { flex-basis: 100% !important; border-right: 0 !important; border-bottom: 1px solid var(--line); }
+}

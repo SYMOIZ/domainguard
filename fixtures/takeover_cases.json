@@ -1,0 +1,1817 @@
+[
+ {
+  "id": 1,
+  "domain": "acme-labs.test",
+  "email": "ali@acme-labs.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2009-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.dnsimple.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.dnsimple.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.dnsimple.com",
+     "ns2.dnsimple.com"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-10T00:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.acme-labs-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 2,
+  "domain": "northwind-hr.test",
+  "email": "maria@northwind-hr.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2010-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-12.awsdns-01.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-900.awsdns-40.net"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns-12.awsdns-01.com",
+     "ns-900.awsdns-40.net"
+    ],
+    "mx": [
+     "northwind-hr-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-11T01:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.northwind-hr-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 3,
+  "domain": "bluepeak-ventures.test",
+  "email": "chen@bluepeak-ventures.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2011-03-12T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-03-12T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns1.registrar-servers.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns2.registrar-servers.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "dns1.registrar-servers.com",
+     "dns2.registrar-servers.com"
+    ],
+    "mx": [
+     "mx1.zoho.eu",
+     "mx2.zoho.eu"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-12T02:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.bluepeak-ventures-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 4,
+  "domain": "lumen-analytics.test",
+  "email": "priya@lumen-analytics.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2012-04-13T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-04-13T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-13T03:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.lumen-analytics-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 5,
+  "domain": "orbit-payroll.test",
+  "email": "tom@orbit-payroll.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2013-05-14T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-05-14T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.dnsimple.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.dnsimple.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.dnsimple.com",
+     "ns2.dnsimple.com"
+    ],
+    "mx": [
+     "orbit-payroll-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-14T04:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.orbit-payroll-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 6,
+  "domain": "cedar-legal.test",
+  "email": "fatima@cedar-legal.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2014-06-15T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-06-15T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-12.awsdns-01.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-900.awsdns-40.net"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns-12.awsdns-01.com",
+     "ns-900.awsdns-40.net"
+    ],
+    "mx": [
+     "mx1.zoho.eu",
+     "mx2.zoho.eu"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-15T05:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.cedar-legal-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 7,
+  "domain": "harbor-logistics.test",
+  "email": "lucas@harbor-logistics.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2015-07-16T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-07-16T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns1.registrar-servers.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns2.registrar-servers.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "dns1.registrar-servers.com",
+     "dns2.registrar-servers.com"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-16T06:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.harbor-logistics-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 8,
+  "domain": "quill-media.test",
+  "email": "sara@quill-media.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2016-08-17T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-08-17T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "quill-media-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-17T07:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.quill-media-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 9,
+  "domain": "summit-dental.test",
+  "email": "omar@summit-dental.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2017-09-18T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-09-18T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.dnsimple.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.dnsimple.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.dnsimple.com",
+     "ns2.dnsimple.com"
+    ],
+    "mx": [
+     "mx1.zoho.eu",
+     "mx2.zoho.eu"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-18T08:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.summit-dental-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 10,
+  "domain": "atlas-robotics.test",
+  "email": "emma@atlas-robotics.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2018-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-12.awsdns-01.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-900.awsdns-40.net"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns-12.awsdns-01.com",
+     "ns-900.awsdns-40.net"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-19T00:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.atlas-robotics-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 11,
+  "domain": "pinecrest-capital.test",
+  "email": "yuki@pinecrest-capital.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2009-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns1.registrar-servers.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns2.registrar-servers.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "dns1.registrar-servers.com",
+     "dns2.registrar-servers.com"
+    ],
+    "mx": [
+     "pinecrest-capital-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-20T01:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.pinecrest-capital-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 12,
+  "domain": "vanta-studio.test",
+  "email": "noah@vanta-studio.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2010-03-12T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-03-12T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "mx1.zoho.eu",
+     "mx2.zoho.eu"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-21T02:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.vanta-studio-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 13,
+  "domain": "keystone-clinic.test",
+  "email": "lena@keystone-clinic.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2011-04-13T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-04-13T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.dnsimple.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.dnsimple.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.dnsimple.com",
+     "ns2.dnsimple.com"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-22T03:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.keystone-clinic-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 14,
+  "domain": "ironleaf-games.test",
+  "email": "raj@ironleaf-games.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2012-05-14T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-05-14T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-12.awsdns-01.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-900.awsdns-40.net"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns-12.awsdns-01.com",
+     "ns-900.awsdns-40.net"
+    ],
+    "mx": [
+     "ironleaf-games-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-23T04:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.ironleaf-games-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 15,
+  "domain": "marlow-consulting.test",
+  "email": "ines@marlow-consulting.test",
+  "kind": "re-registered",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2013-06-15T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-06-15T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns1.registrar-servers.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns2.registrar-servers.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "dns1.registrar-servers.com",
+     "dns2.registrar-servers.com"
+    ],
+    "mx": [
+     "mx1.zoho.eu",
+     "mx2.zoho.eu"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-24T05:12:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-20T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-21T00:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.cheap-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.cheap-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.cheap-parking.example",
+     "ns2.cheap-parking.example"
+    ],
+    "mx": [
+     "mx.marlow-consulting-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 16,
+  "domain": "tidewater-labs.test",
+  "email": "kofi@tidewater-labs.test",
+  "kind": "re-registered (same DNS provider)",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2014-07-16T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-07-16T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-11T00:05:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-15T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-16T00:00:00Z"
+     }
+    ],
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "mx.tidewater-labs-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 17,
+  "domain": "copperline-fin.test",
+  "email": "anna@copperline-fin.test",
+  "kind": "re-registered (same DNS provider)",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2015-08-17T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-08-17T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.dnsimple.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.dnsimple.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.dnsimple.com",
+     "ns2.dnsimple.com"
+    ],
+    "mx": [
+     "copperline-fin-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2026-11-12T00:05:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-11-15T00:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-16T00:00:00Z"
+     }
+    ],
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.dnsimple.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.dnsimple.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.dnsimple.com",
+     "ns2.dnsimple.com"
+    ],
+    "mx": [
+     "mx.copperline-fin-attacker.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 18,
+  "domain": "saffron-foods.test",
+  "email": "diego@saffron-foods.test",
+  "kind": "redemption (registrar catch-all)",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2016-09-18T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-09-18T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-12.awsdns-01.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns-900.awsdns-40.net"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns-12.awsdns-01.com",
+     "ns-900.awsdns-40.net"
+    ],
+    "mx": [
+     "mx1.zoho.eu",
+     "mx2.zoho.eu"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2016-09-18T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2026-10-01T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-02T00:00:00Z"
+     }
+    ],
+    "status": [
+     "redemption period",
+     "client hold"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.registrar-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.registrar-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.registrar-parking.example",
+     "ns2.registrar-parking.example"
+    ],
+    "mx": [
+     "catchall.registrar-parking.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 19,
+  "domain": "ridgeway-schools.test",
+  "email": "mei@ridgeway-schools.test",
+  "kind": "redemption (registrar catch-all)",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2017-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns1.registrar-servers.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "dns2.registrar-servers.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "dns1.registrar-servers.com",
+     "dns2.registrar-servers.com"
+    ],
+    "mx": [
+     "aspmx.l.google.com",
+     "alt1.aspmx.l.google.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2017-01-10T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2026-10-01T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-02T00:00:00Z"
+     }
+    ],
+    "status": [
+     "redemption period",
+     "client hold"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.registrar-parking.example"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.registrar-parking.example"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ns1.registrar-parking.example",
+     "ns2.registrar-parking.example"
+    ],
+    "mx": [
+     "catchall.registrar-parking.example"
+    ]
+   }
+  }
+ },
+ {
+  "id": 20,
+  "domain": "nimbus-devices.test",
+  "email": "sam@nimbus-devices.test",
+  "kind": "pending delete",
+  "before": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2018-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2027-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-05T08:00:00Z"
+     }
+    ],
+    "status": [
+     "client transfer prohibited"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "nimbus-devices-test.mail.protection.outlook.com"
+    ]
+   }
+  },
+  "after": {
+   "rdap": {
+    "objectClassName": "domain",
+    "events": [
+     {
+      "eventAction": "registration",
+      "eventDate": "2018-02-11T10:00:00Z"
+     },
+     {
+      "eventAction": "expiration",
+      "eventDate": "2026-09-20T10:00:00Z"
+     },
+     {
+      "eventAction": "last changed",
+      "eventDate": "2026-11-25T00:00:00Z"
+     }
+    ],
+    "status": [
+     "pending delete"
+    ],
+    "nameservers": [
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "ana.ns.cloudflare.com"
+     },
+     {
+      "objectClassName": "nameserver",
+      "ldhName": "bob.ns.cloudflare.com"
+     }
+    ]
+   },
+   "dns": {
+    "resolves": true,
+    "nameservers": [
+     "ana.ns.cloudflare.com",
+     "bob.ns.cloudflare.com"
+    ],
+    "mx": [
+     "nimbus-devices-test.mail.protection.outlook.com"
+    ]
+   }
+  }
+ }
+]

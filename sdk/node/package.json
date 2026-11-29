@@ -1,0 +1,13 @@
+{
+  "name": "domainguard-sdk",
+  "version": "1.0.0",
+  "description": "Check an email's domain before you send a password reset, magic link or trust a Google sign-in.",
+  "type": "module",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.mjs" } },
+  "files": ["index.mjs", "index.d.ts", "README.md"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["security", "account-takeover", "domain", "rdap", "password-reset"]
+}

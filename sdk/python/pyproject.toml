@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "domainguard"
+version = "1.0.0"
+description = "Check an email's domain before you send a password reset, magic link or trust a Google sign-in."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["domainguard"]
