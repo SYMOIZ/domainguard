@@ -23,3 +23,7 @@ deploy/local.env
 video/
 DONE.md
 DomainGuard-launch.mp4
+
+.claude/
+.vercel/
+SUBMISSION.md

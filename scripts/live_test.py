@@ -27,7 +27,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-API = os.environ.get("DG_API", "https://sukoon.tech/domainguard-api")
+API = os.environ.get("DG_API", "https://d1g7b71o0m6jbk.cloudfront.net/api")
 STATE = Path(os.environ.get("DG_STATE", ROOT / "web" / ".env.live-test.json"))
 POOL = os.environ.get("DG_USER_POOL_ID", "")
 

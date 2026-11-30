@@ -13,8 +13,7 @@ changes owner or starts to die.**
 
 <p>
   <a href="https://d1g7b71o0m6jbk.cloudfront.net"><img alt="Live on AWS" src="https://img.shields.io/badge/Live%20on%20AWS-open%20DomainGuard-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white"></a>
-  <a href="https://domainguard-snowy.vercel.app"><img alt="Mirror" src="https://img.shields.io/badge/Mirror-open%20demo-111113?style=for-the-badge"></a>
-  <a href="https://builder.aws.com"><img alt="AWS hackathon" src="https://img.shields.io/badge/AWS%20Builder%20Center-Let%20the%20Agent%20Review%20You-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"></a>
+  <a href="https://builder.aws.com/build/hackathons/7a94862a-95ea-37c2-9644-710d158a1316/let-the-agent-review-you"><img alt="AWS hackathon" src="https://img.shields.io/badge/AWS%20Builder%20Center-Let%20the%20Agent%20Review%20You-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"></a>
 </p>
 
 ## Video
@@ -111,9 +110,10 @@ flowchart LR
 | `tests/` | 75 pytest tests (every verdict branch, API auth/scoping, rate limits, headers) |
 | `fixtures/` | 20 takeover cases (saved RDAP fixtures) and 200 stable domains |
 | `scripts/` | Deploy over SSM, attack replay, live end-to-end tests |
-| `infra/auth.yaml` | Cognito user pool + confidential client (CloudFormation) |
+| `infra/` | Cognito user pool + confidential client (`auth.yaml`, CloudFormation) and the EC2 role policy |
+| `results/` | Attack-replay results, before and after |
 | `deploy/host_setup.sh` | Idempotent host setup (database, container, nginx, backups) |
-| `docs/` | Well-Architected review summary and screenshots |
+| `docs/` | Well-Architected review, screenshots, original design (`design/`), agent build prompts |
 
 ## Use the API
 
