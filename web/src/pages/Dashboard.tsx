@@ -1,6 +1,8 @@
 import { ReactNode, useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import QRCode from "qrcode";
+import CheckPanel from "./CheckPanel";
+import { Logo } from "../components/ui";
 import { Alert, api, ApiError, ApiKey, DomainRow, Overview } from "../api";
 import { currentEmail, setupTotp, signOut, verifyTotp } from "../auth";
 import {
@@ -22,13 +24,13 @@ export function DashboardShell() {
   }, [navigate]);
   if (!email) return <div style={{ padding: 48 }} aria-busy="true"><Skeleton w={200} h={20} /></div>;
   const items: [string, keyof typeof Icons, string][] = [
-    ["/app", "overview", "Overview"], ["/app/domains", "domains", "Domains"], ["/app/alerts", "alerts", "Alerts"],
+    ["/app", "overview", "Overview"], ["/app/check", "domains", "Check a domain"], ["/app/domains", "domains", "Domains"], ["/app/alerts", "alerts", "Alerts"],
     ["/app/keys", "keys", "API keys"], ["/app/sdk", "sdk", "SDK"], ["/app/settings", "settings", "Settings"],
   ];
   return (
     <div style={{ display: "flex", flexWrap: "wrap", minHeight: "100vh" }}>
       <aside style={{ flex: "0 0 240px", borderRight: "1px solid var(--line)", background: "var(--bg2)", padding: "16px 16px 24px", display: "flex", flexDirection: "column", gap: 32 }}>
-        <Link className="wordmark" style={{ paddingLeft: 8 }} to="/">DomainGuard</Link>
+        <Link className="wordmark" style={{ paddingLeft: 8 }} to="/"><Logo />DomainGuard</Link>
         <nav aria-label="Dashboard" style={{ display: "flex", flexDirection: "column", gap: 2 }}>
           {items.map(([to, icon, label]) => (
             <NavLink key={to} to={to} end={to === "/app"} className={({ isActive }) => `side-item${isActive ? " active" : ""}`}>
@@ -120,6 +122,17 @@ export function OverviewPage() {
         <h1 className="t-h3">Overview</h1>
         {data && !data.isAdmin && <span className="pill skipped">Showing your company's domain only</span>}
       </div>
+      <div style={{ marginTop: 24, padding: 24, borderRadius: 12, background: "var(--bg2)", border: "1px solid var(--line)" }}>
+        <p style={{ fontWeight: 600 }}>What DomainGuard does</p>
+        <p className="t-small fg2" style={{ marginTop: 6, maxWidth: 820 }}>When a company's domain expires, anyone can buy it, recreate its email addresses and click "Forgot password" on every app its people used. DomainGuard fingerprints each user's email domain (registration date, expiry, registrar, nameservers, mail servers), re-checks it daily and before every reset or sign-in, and stops email recovery the moment the domain changes owner or starts to die.</p>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 16 }}>
+          {[["Safe", "nothing changed"], ["Watch", "expiring or DNS moved"], ["Freeze", "dying or not registered: hold resets"], ["Block", "new owner: no reset email, sessions revoked"]].map(([v, d]) => (
+            <span key={v} style={{ display: "flex", alignItems: "center", gap: 8 }}><Pill verdict={v} small /><span className="t-small fg2">{d}</span></span>
+          ))}
+        </div>
+        <p className="t-small fg2" style={{ marginTop: 14 }}>The numbers below come from your watched domains and every reset or sign-in your apps checked through the API.</p>
+      </div>
+      <div style={{ marginTop: 24 }}><CheckPanel compact /></div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "24px 0", marginTop: 32 }}>
         {data ? (
           <>
@@ -194,6 +207,7 @@ export function DomainsPage() {
   return (
     <div>
       <h1 className="t-h3">Domains</h1>
+      <p className="t-small fg2" style={{ marginTop: 8, maxWidth: 760 }}>Every company domain your users signed up with. Each one has a baseline fingerprint and is re-checked every day at 02:00 UTC. Click a domain to see what changed since your users signed up.</p>
       <p className="t-small fg2" style={{ marginTop: 8 }}>{data ? `Showing ${rows.length} of ${all.length} watched domains.` : "Loading…"}</p>
       {data?.isAdmin && (
         <form onSubmit={(e) => { e.preventDefault(); if (add.trim()) watch(); }} style={{ display: "flex", gap: 8, marginTop: 16, maxWidth: 480 }}>
@@ -243,7 +257,7 @@ export function AlertsPage() {
   return (
     <div>
       <h1 className="t-h3">Alerts</h1>
-      <p className="t-small fg2" style={{ marginTop: 8 }}>Blocked attempts and domains that need attention. Kept for 90 days.</p>
+      <p className="t-small fg2" style={{ marginTop: 8 }}>Every time someone tried to reset a password or sign in with an email on a risky domain, DomainGuard stopped it and logged it here. Kept for 90 days.</p>
       <label className="t-small" style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 24 }}>
         <input type="checkbox" checked={all} onChange={(e) => setAll(e.target.checked)} style={{ width: 16, height: 16, accentColor: "var(--fg)" }} />
         Include resets that were allowed
@@ -407,3 +421,13 @@ export function SettingsPage() {
 
 export const NODE_INSTALL = "npm install https://github.com/SYMOIZ/domainguard/releases/download/sdk-v1.0.0/domainguard-sdk-1.0.0.tgz";
 export const PY_INSTALL = 'pip install "git+https://github.com/SYMOIZ/domainguard.git#subdirectory=sdk/python"';
+
+export function CheckPage() {
+  return (
+    <div>
+      <h1 className="t-h3">Check a domain</h1>
+      <p className="t-small fg2" style={{ marginTop: 8, maxWidth: 760 }}>Look up any domain or email live and see exactly why it is Safe, Watch, Freeze or Block. Add the date your users signed up to catch domains that were re-registered by someone else.</p>
+      <div style={{ marginTop: 24 }}><CheckPanel /></div>
+    </div>
+  );
+}

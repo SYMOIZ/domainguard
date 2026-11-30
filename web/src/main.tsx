@@ -6,7 +6,7 @@ import "./app.css";
 import { loadDevSession } from "./auth";
 import { ThemeProvider } from "./components/ui";
 import Checker from "./pages/Checker";
-import { AlertsPage, DashboardShell, DomainsPage, KeysPage, OverviewPage, SdkPage, SettingsPage } from "./pages/Dashboard";
+import { AlertsPage, CheckPage, DashboardShell, DomainsPage, KeysPage, OverviewPage, SdkPage, SettingsPage } from "./pages/Dashboard";
 import Demo from "./pages/Demo";
 import Developers from "./pages/Developers";
 import DomainDetail from "./pages/DomainDetail";
@@ -39,6 +39,7 @@ loadDevSession().finally(() => createRoot(document.getElementById("root")!).rend
           <Route path="/demo" element={<Demo />} />
           <Route path="/app" element={<DashboardShell />}>
             <Route index element={<OverviewPage />} />
+            <Route path="check" element={<CheckPage />} />
             <Route path="domains" element={<DomainsPage />} />
             <Route path="domains/:domain" element={<DomainDetail />} />
             <Route path="alerts" element={<AlertsPage />} />

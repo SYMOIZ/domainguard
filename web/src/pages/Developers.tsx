@@ -51,6 +51,10 @@ export default function Developers() {
             </nav>
           </aside>
           <div style={{ flex: "999 1 560px", minWidth: 0, maxWidth: 720, paddingTop: 48, paddingBottom: 96 }}>
+            <div style={{ padding: "16px 20px", borderRadius: 10, background: "var(--bg2)", border: "1px solid var(--line)", marginBottom: 32, display: "flex", flexWrap: "wrap", gap: 12, alignItems: "center", justifyContent: "space-between" }}>
+              <span className="t-small"><b>The API is private.</b> Every call to <span className="mono">/v1/check</span> needs an API key, and keys are only issued to signed-in accounts (hashed, revocable, rate-limited).</span>
+              <Link className="btn btn-primary btn-sm" to="/signin?mode=signup">Sign in to get your API key</Link>
+            </div>
             <p className="t-meta">Developers</p>
             <h1 className="t-h1" style={{ marginTop: 16 }}>Quickstart</h1>
             <p className="t-body fg2" style={{ marginTop: 16, maxWidth: 640 }}>Check an email address before you send any reset email, magic link or Google sign-in. It takes three steps.</p>

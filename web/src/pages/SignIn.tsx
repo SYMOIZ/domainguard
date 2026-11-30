@@ -1,7 +1,7 @@
 import { FormEvent, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { confirmReset, confirmSignUp, requestReset, resendCode, signIn, SignInResult, signUp } from "../auth";
-import { ErrorNote } from "../components/ui";
+import { ErrorNote, Logo } from "../components/ui";
 
 type Mode = "signin" | "signup" | "confirm" | "totp" | "forgot" | "reset";
 
@@ -75,7 +75,7 @@ export default function SignIn() {
 
   return (
     <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 48, padding: "48px 24px" }}>
-      <Link className="wordmark" style={{ fontSize: 20 }} to="/">DomainGuard</Link>
+      <Link className="wordmark" style={{ fontSize: 20 }} to="/"><Logo />DomainGuard</Link>
       <main style={{ width: "100%", maxWidth: 360, display: "flex", flexDirection: "column", gap: 24 }}>
         <h1 className="t-h3" style={{ textAlign: "center" }}>{TITLES[mode]}</h1>
         {mode === "signup" && <p className="t-small fg2" style={{ textAlign: "center", marginTop: -12 }}>Free. We'll email you a 6-digit code to confirm it's you.</p>}

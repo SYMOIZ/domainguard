@@ -11,3 +11,4 @@ body { background: #fff; }
 @media (max-width: 720px) {
   .dg aside { flex-basis: 100% !important; border-right: 0 !important; border-bottom: 1px solid var(--line); }
 }
+.dg .wordmark { display: inline-flex; align-items: center; gap: 10px; }

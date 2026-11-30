@@ -186,7 +186,7 @@ export function Header() {
     <header style={{ borderBottom: "1px solid var(--line)" }}>
       <Container>
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "8px 24px", minHeight: 72, padding: "8px 0" }}>
-          <Link className="wordmark" to="/">DomainGuard</Link>
+          <Link className="wordmark" to="/"><Logo />DomainGuard</Link>
           <nav aria-label="Main" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8 }}>
             <a className="nav-link" href="/#products">Product</a>
             <a className="nav-link" href="/#how">How it works</a>
@@ -207,7 +207,7 @@ export function Footer() {
       <Container>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: 40, padding: "64px 0 48px" }}>
           <div style={{ maxWidth: 320 }}>
-            <Link className="wordmark" to="/">DomainGuard</Link>
+            <Link className="wordmark" to="/"><Logo />DomainGuard</Link>
             <p className="t-small fg2" style={{ marginTop: 8 }}>Email is rented. Identity shouldn't be.</p>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 80 }}>
@@ -280,5 +280,18 @@ export function ErrorNote({ message }: { message: string }) {
     <p role="alert" className="t-small" style={{ marginTop: 16, padding: "12px 16px", borderRadius: 6, background: "var(--blk-bg)", color: "var(--blk-fg)" }}>
       {message}
     </p>
+  );
+}
+
+// ---------------------------------------------------------------- logo: a shield with the lifecycle track's red "new owner" notch
+export function Logo({ size = 26 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" style={{ flex: "none" }}>
+      <path d="M16 2.5 4.5 6.8v8.4c0 7.3 4.9 12.4 11.5 14.3 6.6-1.9 11.5-7 11.5-14.3V6.8L16 2.5Z" fill="var(--fg)" />
+      <rect x="9" y="14.2" width="5.2" height="3.4" rx="1.2" fill="#30A46C" />
+      <rect x="15.2" y="14.2" width="3.4" height="3.4" rx="1" fill="#FFB020" />
+      <rect x="19.6" y="14.2" width="3.4" height="3.4" rx="1.2" fill="#E5484D" />
+      <rect x="20.7" y="11.4" width="1.3" height="9" rx="0.65" fill="var(--bg)" />
+    </svg>
   );
 }
