@@ -1,4 +1,4 @@
-# DomainGuard
+﻿# DomainGuard
 
 **Email is rented. Identity shouldn't be.**
 
@@ -19,8 +19,7 @@ changes owner or starts to die.**
 
 ## Video
 
-<!-- YouTube: replace VIDEO_ID below with your YouTube video id -->
-[![DomainGuard product video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![DomainGuard product video](https://img.youtube.com/vi/3mfGvGr03bY/maxresdefault.jpg)](https://www.youtube.com/watch?v=3mfGvGr03bY)
 
 Until the YouTube link is added: [download the 2:32 overview](https://github.com/SYMOIZ/domainguard/releases/download/launch-video/DomainGuard-launch.mp4).
 
