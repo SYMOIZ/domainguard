@@ -21,6 +21,7 @@ export default function SignIn() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [code, setCode] = useState("");
+  const [password2, setPassword2] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
@@ -43,6 +44,7 @@ export default function SignIn() {
       if (mode === "signin") await handle(await signIn(email, password));
       else if (mode === "totp" && totp) await handle(await totp(code));
       else if (mode === "signup") {
+        if (password !== password2) { setError("Passwords don't match."); return; }
         const err = await signUp(email, password);
         if (err) setError(err);
         else { go("confirm"); setNote(`We sent a 6-digit code to ${email}. It can take a minute; check spam too.`); }
@@ -76,6 +78,8 @@ export default function SignIn() {
       <Link className="wordmark" style={{ fontSize: 20 }} to="/">DomainGuard</Link>
       <main style={{ width: "100%", maxWidth: 360, display: "flex", flexDirection: "column", gap: 24 }}>
         <h1 className="t-h3" style={{ textAlign: "center" }}>{TITLES[mode]}</h1>
+        {mode === "signup" && <p className="t-small fg2" style={{ textAlign: "center", marginTop: -12 }}>Free. We'll email you a 6-digit code to confirm it's you.</p>}
+        {mode === "signin" && <p className="t-small fg2" style={{ textAlign: "center", marginTop: -12 }}>Welcome back. Sign in to your dashboard.</p>}
         {(mode === "signin" || mode === "signup") && (
           <>
             <button type="button" className="btn btn-secondary" style={{ width: "100%" }} disabled
@@ -101,6 +105,10 @@ export default function SignIn() {
               <input id="si-pass" className="input" type="password" required minLength={mode === "signin" ? 1 : 10}
                 autoComplete={mode === "signin" ? "current-password" : "new-password"}
                 placeholder={mode === "signin" ? "Password" : "10+ characters, upper, lower, number"} value={password} onChange={(e) => setPassword(e.target.value)} /></div>
+          )}
+          {mode === "signup" && (
+            <div><label className="label" htmlFor="si-pass2">Confirm password</label>
+              <input id="si-pass2" className="input" type="password" required minLength={10} autoComplete="new-password" value={password2} onChange={(e) => setPassword2(e.target.value)} /></div>
           )}
           <button className="btn btn-primary" style={{ width: "100%" }} type="submit" disabled={busy}>{busy ? "Working…" : BUTTONS[mode]}</button>
         </form>
