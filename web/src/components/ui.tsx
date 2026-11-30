@@ -9,9 +9,9 @@ const ThemeCtx = createContext<{ theme: Theme; setTheme: (t: Theme) => void }>({
 
 function readTheme(): Theme {
   try {
-    return localStorage.getItem("dg_theme") === "dark" ? "dark" : "light";
+    return localStorage.getItem("dg_theme") === "light" ? "light" : "dark";
   } catch {
-    return "light";
+    return "dark";
   }
 }
 
@@ -284,14 +284,12 @@ export function ErrorNote({ message }: { message: string }) {
 }
 
 // ---------------------------------------------------------------- logo: a shield with the lifecycle track's red "new owner" notch
-export function Logo({ size = 26 }: { size?: number }) {
+export function Logo({ size = 40 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" style={{ flex: "none" }}>
-      <path d="M16 2.5 4.5 6.8v8.4c0 7.3 4.9 12.4 11.5 14.3 6.6-1.9 11.5-7 11.5-14.3V6.8L16 2.5Z" fill="var(--fg)" />
-      <rect x="9" y="14.2" width="5.2" height="3.4" rx="1.2" fill="#30A46C" />
-      <rect x="15.2" y="14.2" width="3.4" height="3.4" rx="1" fill="#FFB020" />
-      <rect x="19.6" y="14.2" width="3.4" height="3.4" rx="1.2" fill="#E5484D" />
-      <rect x="20.7" y="11.4" width="1.3" height="9" rx="0.65" fill="var(--bg)" />
+      <defs><linearGradient id="dg-shield" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFB020" /><stop offset="1" stopColor="#FF6B2C" /></linearGradient></defs>
+      <path d="M16 1.5 3.8 6.2v9c0 7.8 5.2 13.3 12.2 15.3 7-2 12.2-7.5 12.2-15.3v-9L16 1.5Z" fill="url(#dg-shield)" />
+      <path d="M10.2 16.4l4 4 7.8-8.6" fill="none" stroke="#0E0F11" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }

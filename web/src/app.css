@@ -12,3 +12,23 @@ body { background: #fff; }
   .dg aside { flex-basis: 100% !important; border-right: 0 !important; border-bottom: 1px solid var(--line); }
 }
 .dg .wordmark { display: inline-flex; align-items: center; gap: 10px; }
+
+/* ---- visual refresh: dark-first, AWS-orange accent, card surfaces ---- */
+.dg { --accent: #FF9900; --accent-2: #FF6B2C; }
+.dg .wordmark { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; gap: 12px; }
+.dg .btn-primary { background: linear-gradient(135deg, #FFB020, #FF6B2C); color: #0E0F11; font-weight: 700; box-shadow: 0 6px 24px rgba(255,140,40,.25); }
+.dg .btn-primary:hover { opacity: 1; filter: brightness(1.08); }
+.dg .btn-secondary { border-color: var(--line-input); }
+.dg .nav-link.active, .dg .tab.active { color: var(--fg); border-bottom-color: var(--accent); }
+.dg .side-item.active { background: rgba(255,153,0,.12); color: #FFB020; box-shadow: inset 3px 0 0 #FF9900; }
+.dg .side-item:hover { background: rgba(255,153,0,.08); }
+.dg[data-theme="dark"] { background: radial-gradient(1200px 600px at 80% -10%, rgba(255,153,0,.10), transparent 60%), #0E0F11; }
+.dg[data-theme="dark"] .t-hero, .dg[data-theme="dark"] .t-h1 { background: linear-gradient(180deg, #FFFFFF, #B9BCC6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dg .stat-card { padding: 20px 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg2); position: relative; overflow: hidden; }
+.dg .stat-card::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 3px; background: linear-gradient(90deg, #30A46C, #FFB020, #E5484D); }
+.dg .stat-card p:first-child { font-size: 44px !important; }
+.dg .win, .dg .input { border-radius: 10px; }
+.dg .input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(255,153,0,.2); outline: none; }
+.dg .row-link:hover { background: rgba(255,153,0,.06); }
+.dg aside { background: var(--bg2); }
+.dg .link { border-bottom-color: var(--accent); }

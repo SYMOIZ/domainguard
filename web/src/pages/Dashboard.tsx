@@ -101,7 +101,7 @@ function AlertTable({ alerts }: { alerts: Alert[] }) {
 }
 
 const Stat = ({ n, label, spark, stroke, first }: { n: ReactNode; label: string; spark?: number[]; stroke?: string; first?: boolean }) => (
-  <div style={{ flex: "1 1 200px", minWidth: 0, padding: first ? "8px 24px 8px 0" : "8px 24px", borderLeft: first ? undefined : "1px solid var(--line)" }}>
+  <div className="stat-card" style={{ flex: "1 1 200px", minWidth: 0 }}>
     <p style={{ fontSize: 40, lineHeight: "48px", fontWeight: 600, letterSpacing: "-0.03em" }}>{n}</p>
     <p className="t-small fg2" style={{ marginTop: 8 }}>{label}</p>
     {spark && <div style={{ marginTop: 8 }}><Sparkline values={spark} stroke={stroke} /></div>}
@@ -133,7 +133,7 @@ export function OverviewPage() {
         <p className="t-small fg2" style={{ marginTop: 14 }}>The numbers below come from your watched domains and every reset or sign-in your apps checked through the API.</p>
       </div>
       <div style={{ marginTop: 24 }}><CheckPanel compact /></div>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: "24px 0", marginTop: 32 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 32 }}>
         {data ? (
           <>
             <Stat first n={data.domainsWatched.toLocaleString()} label="Domains watched" />
